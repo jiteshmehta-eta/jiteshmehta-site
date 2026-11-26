@@ -1,9 +1,9 @@
 # jiteshmehta-site
-Website for Jitesh Mehta, Independent Advisor to Boards, CEOs and CSCOs
+Website for Jitesh Mehta, Independent Enterprise Technologies Advisor to Boards, CEOs and CSCOs
 
 ## What this is
 
-The website for Jitesh Mehta, Independent Advisor, live at https://jiteshmehta.in. It is plain HTML and CSS. There is no build step, no JavaScript, no tracking and no cookies. It is hosted free on GitHub Pages from the root of the `main` branch.
+The website for Jitesh Mehta, Independent Enterprise Technologies Advisor, live at https://jiteshmehta.in. It is plain HTML and CSS. There is no build step, no JavaScript, no tracking and no cookies. It is hosted free on GitHub Pages from the root of the `main` branch.
 
 ## What is in this folder
 
