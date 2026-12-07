@@ -215,9 +215,10 @@ a:focus-visible {
   background: var(--gold);
 }
 
+/* Section intros run the full width of the card row they introduce, so
+   their right edge lines up with the cards (Jitesh, 7 December 2026). */
 .intro {
   margin-top: 1.25rem;
-  max-width: 38rem;
 }
 
 /* ---------- Justified body prose ---------- */
@@ -520,7 +521,6 @@ a:focus-visible {
 }
 
 .cta__text {
-  max-width: 38rem;
   margin-top: 0.75rem;
   margin-bottom: 1.5rem;
 }
@@ -528,10 +528,6 @@ a:focus-visible {
 /* Enquiry form. Web3Forms emails each message to jitesh@jiteshmehta.in;
    the access key in index.html only says where to deliver, it is not a
    secret. The hidden "botcheck" box is a trap for spam robots. */
-.cta__form {
-  max-width: 38rem;
-}
-
 .cta__trap {
   display: none;
 }
