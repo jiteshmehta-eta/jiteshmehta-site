@@ -503,11 +503,10 @@ a:focus-visible {
   line-height: 1.4;
 }
 
-/* ---------- Discuss your requirement ---------- */
+/* ---------- Available for assignments ---------- */
 
 /* Light grey band just above Contact. The button opens the visitor's
-   email app; the Contact section below gives the address for anyone
-   without one. */
+   email app; the line under it gives the address for anyone without one. */
 .cta {
   background: var(--panel);
 }
@@ -522,6 +521,12 @@ a:focus-visible {
   max-width: 38rem;
   margin-top: 0.75rem;
   margin-bottom: 1.5rem;
+}
+
+.cta__alt {
+  margin-top: 0.75rem;
+  color: var(--grey);
+  font-size: 0.9375rem;
 }
 
 /* ---------- Contact ---------- */
