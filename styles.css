@@ -474,10 +474,6 @@ a:focus-visible {
   border: 1px solid var(--hairline);
 }
 
-.about__text {
-  max-width: 40rem;
-}
-
 .about__note {
   margin-top: 1rem;
   color: var(--navy);
