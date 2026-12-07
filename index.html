@@ -374,7 +374,20 @@
       <div class="wrap">
         <h2 class="cta__title" id="cta-title">Available for advisory assignments and senior roles</h2>
         <p class="cta__text">I take on one engagement at a time, as an independent advisor, interim lead or consultant on the client side. If your organisation is planning an SAP S/4HANA, EAM or procurement change, or needs senior supply chain leadership on an energy or EPC programme, I would be glad to talk.</p>
-        <a class="btn btn--gold" href="mailto:jitesh@jiteshmehta.in?subject=Discuss%20an%20assignment">Discuss an Assignment</a>
+        <form class="cta__form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="df674b1d-fcad-4409-bf43-428d875df6d7">
+          <input type="hidden" name="subject" value="Assignment enquiry from jiteshmehta.in">
+          <input type="hidden" name="from_name" value="jiteshmehta.in">
+          <input class="cta__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="cta__fields">
+            <label class="cta__field">Name<input type="text" name="name" autocomplete="name" required></label>
+            <label class="cta__field">Company<input type="text" name="company" autocomplete="organization"></label>
+            <label class="cta__field cta__field--wide">Email<input type="email" name="email" autocomplete="email" required></label>
+            <label class="cta__field cta__field--wide">Message<textarea name="message" rows="4" required></textarea></label>
+          </div>
+          <button class="btn btn--gold" type="submit">Discuss an Assignment</button>
+          <p class="cta__status" role="status" aria-live="polite"></p>
+        </form>
         <p class="cta__alt">or write to <a href="mailto:jitesh@jiteshmehta.in">jitesh@jiteshmehta.in</a></p>
       </div>
     </section>

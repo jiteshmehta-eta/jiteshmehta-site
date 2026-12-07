@@ -433,11 +433,13 @@ a:focus-visible {
   border: 2px solid var(--navy);
   background: var(--navy);
   color: var(--white);
+  font-family: inherit;
   font-size: 1.0625rem;
   font-weight: 700;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
+  cursor: pointer;
 }
 
 .btn:hover {
@@ -521,6 +523,65 @@ a:focus-visible {
   max-width: 38rem;
   margin-top: 0.75rem;
   margin-bottom: 1.5rem;
+}
+
+/* Enquiry form. Web3Forms emails each message to jitesh@jiteshmehta.in;
+   the access key in index.html only says where to deliver, it is not a
+   secret. The hidden "botcheck" box is a trap for spam robots. */
+.cta__form {
+  max-width: 38rem;
+}
+
+.cta__trap {
+  display: none;
+}
+
+.cta__fields {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.cta__field {
+  display: block;
+  color: var(--navy);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.cta__field input,
+.cta__field textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--hairline);
+  border-radius: 0;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.cta__field textarea {
+  resize: vertical;
+}
+
+.cta__field input:focus-visible,
+.cta__field textarea:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 0;
+}
+
+.cta__status {
+  margin-top: 0.75rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.cta__status:empty {
+  display: none;
 }
 
 .cta__alt {
@@ -660,6 +721,14 @@ a:focus-visible {
 
   .cta__title {
     font-size: 1.75rem;
+  }
+
+  .cta__fields {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cta__field--wide {
+    grid-column: 1 / -1;
   }
 
   .contact__row {
