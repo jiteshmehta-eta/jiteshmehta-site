@@ -582,6 +582,13 @@ a:focus-visible {
   font-size: 0.9375rem;
 }
 
+/* "Then spend." always on its own line, in gold (gold on navy, never on
+   white). Jitesh, 7 December 2026. */
+.principle__close {
+  display: block;
+  color: var(--gold);
+}
+
 /* ---------- Contact ---------- */
 
 .contact {
