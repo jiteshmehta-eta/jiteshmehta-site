@@ -615,13 +615,6 @@ a:focus-visible {
   overflow-wrap: anywhere;
 }
 
-/* "Save my contact": downloads Jitesh_Mehta.vcf (no phone number, by his
-   choice). Solid gold like the other home page buttons, because a gold
-   outline on this light panel would be gold on near-white. */
-.contact__save {
-  margin-top: 1.5rem;
-}
-
 .contact a {
   display: inline-block;
   padding: 0.25rem 0;
