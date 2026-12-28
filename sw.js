@@ -5,7 +5,7 @@
    by one. Replacing a PDF under its existing name needs no change here,
    because every file is refreshed from the network whenever one is available. */
 
-const VERSION = 'v7';
+const VERSION = 'v8';
 const CACHE = 'jm-' + VERSION;
 
 /* Saved on first visit, so the site opens with no connection. */
@@ -25,6 +25,7 @@ const PAGES = [
   '/insights/supply-chain-expires-2027.html',
   '/insights/erp-core-stays.html',
   '/insights/built-an-erp-with-ai.html',
+  '/insights/owners-bulldozed-long-enough.html',
   '/templates/piping-materials-cataloguing-template.html',
   '/software/jm-erp.html'
 ];
@@ -35,6 +36,7 @@ const DOCUMENTS = [
   '/downloads/JM_ETA_SAP_Value_Protection_Guide.pdf',
   '/downloads/JM_ETA_CEO_Checklist.pdf',
   '/downloads/JM_ETA_SAP_SI_Challenge_Checklist.pdf',
+  '/downloads/erp-eam-vendor-accountability-charter.pdf',
   '/downloads/JM_ETA_Capability_Statement.pdf'
 ];
 
