@@ -72,7 +72,7 @@ footer div{max-width:760px;margin:0 auto;padding:22px 16px}
 <h1>The Piping Materials Cataloguing Template</h1>
 <p class="sub">A free Excel template that stops duplicate and incomplete material codes at the request, before they ever reach your material master.</p>
 <p class="by">By Jitesh Mehta, Independent Enterprise Technologies Advisor · Version 2.3, November 2026</p>
-<div class="dl"><a class="dlbtn" href="/downloads/JM_ETA_Piping_Materials_Cataloguing_Template.xlsx" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">Download the template</a><span>Excel workbook, 26 sheets, about 12 MB. Free. No sign up. No macros.</span></div>
+<div class="dl"><a class="dlbtn" href="/downloads/JM_ETA_Piping_Materials_Cataloguing_Template.xlsx" download type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">Download the template</a><span>Excel workbook, 26 sheets, about 11 MB. Free. No sign up. No macros.</span></div>
 
 <h2>Why this template exists</h2>
 <p>Most bad material master data starts at the request. A request that leaves out the schedule, the class or the material grade gets coded anyway. An item that already exists gets a second code because nobody searched first. Duplicate codes split your stock, hide what you already own and inflate your inventory.</p>
@@ -106,6 +106,21 @@ footer div{max-width:760px;margin:0 auto;padding:22px 16px}
 <li><strong>UNSPSC proposed automatically</strong> from the official code set, for the cataloguer to confirm.</li>
 <li><strong>Additive manufacturing ready.</strong> An optional section records whether an item could be 3D printed later, using the ISO/ASTM 52900 process categories.</li>
 </ul>
+
+<h2>How to fill it in</h2>
+<p>Start on the Request Header, once per request. It records the requester, with your MR or PR number as the request reference, and that reference then appears in every Line ID. Then add one row per item on the commodity sheet for that item family. Row 6 on every sheet is a worked example; enter your own items from row 7, and pick values from the drop down lists wherever one is offered.</p>
+<p>The band above each column tells you what is expected:</p>
+<ul>
+<li><strong>Mandatory:</strong> must be filled before the line can be submitted.</li>
+<li><strong>If applicable:</strong> required when the item or a rule calls for it, for example the PSL for API 5L pipe or the part numbers for a proprietary item.</li>
+<li><strong>Optional:</strong> useful for search and planning. It never blocks the line.</li>
+<li><strong>Auto:</strong> calculated by the template and locked.</li>
+<li><strong>Reviewer:</strong> for the warehouse supervisor and the cataloguer only. Requesters leave it blank.</li>
+</ul>
+<p>Every commodity sheet groups its columns in the same order: line, classification, specification, identification, stock and usage, duplicate check, additive manufacturing, outputs, and a supply chain review section for reviewers only. On the Pipe sheet, for example, the specification columns ask for the piping class, pipe type, material specification, grade, size, schedule or wall, dimensional standard, end finish, length, sour service and inspection certificate. Identification asks for the manufacturer, the manufacturer part number and the OEM part number where they apply. Stock and usage asks for the quantity, unit of measure, stock type, criticality and the equipment where the item is used.</p>
+<p>Write sizes and lengths as plain text with the unit and no space, such as 6IN or 6M, and never use the inch sign. On the Non Metallic Pipe sheet, enter the pressure rating as a number and pick its unit, because GRP, PE and RTP line pipe are rated by pressure, not by schedule.</p>
+<p>When a line is complete, the template writes its descriptions for you. The worked example on the Pipe sheet, a 6 inch seamless ASTM A106 Grade B pipe, becomes the short text PIPE:6IN,SCH40,SMLS,A106 GRB,BE, together with a full purchase order text built from every filled field.</p>
+<p><strong>Refresh the master before every request.</strong> Export your material master from the ERP and paste it as values into the Material Master sheet, columns A to O, from row 6. The UIC and the short text are required; the other columns improve matching. A fresh extract means the duplicate check also sees the codes created since your last request.</p>
 
 <h2>The five level duplicate check</h2>
 <p>Paste an export of your material master into the Material Master sheet (it holds 20,000 rows and can be extended). Every request line is then checked against it:</p>
