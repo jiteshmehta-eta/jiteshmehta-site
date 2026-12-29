@@ -5,7 +5,7 @@
    by one. Replacing a PDF under its existing name needs no change here,
    because every file is refreshed from the network whenever one is available. */
 
-const VERSION = 'v8';
+const VERSION = 'v9';
 const CACHE = 'jm-' + VERSION;
 
 /* Saved on first visit, so the site opens with no connection. */
@@ -27,7 +27,8 @@ const PAGES = [
   '/insights/built-an-erp-with-ai.html',
   '/insights/owners-bulldozed-long-enough.html',
   '/templates/piping-materials-cataloguing-template.html',
-  '/software/jm-erp.html'
+  '/software/jm-erp.html',
+  '/resources/sap-value-protection-guide.html'
 ];
 
 /* Saved only inside the installed app, so an ordinary website visitor on
